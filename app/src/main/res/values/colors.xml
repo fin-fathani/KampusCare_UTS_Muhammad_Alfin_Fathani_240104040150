@@ -1,0 +1,10 @@
+<resources>
+    <color name="navy">#102B3F</color>
+    <color name="teal">#007F82</color>
+    <color name="teal_dark">#005B60</color>
+    <color name="pale">#F3F8F8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted">#526675</color>
+    <color name="yellow">#F5C85D</color>
+    <color name="danger">#B3261E</color>
+</resources>
